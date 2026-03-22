@@ -1,0 +1,49 @@
+# ASTM D6673 sample — basic shirt pattern
+# Units: mm  Strip width: 1500mm
+H,ASTM-D6673,1.0,MM,Sample shirt pattern,2026-03-22,rubicon
+
+M,MARKER001,1500,4000,Cotton,0,
+
+# ── FRONT BODY ────────────────────────────────────────────────────
+# Trapezoidal front panel: ~400mm wide, 620mm tall
+# grain vertical (90°), no rotation allowed
+P,FRONT-BODY,1,Cotton,0,0,0,0,90,0,Shirt front panel
+PL,0, 0,0, 380,0, 400,50, 380,620, 0,620, 0,0
+G,190,30, 190,590
+N,190,0, 270, 0, 8, 3
+T,160,300, 0, 12, FRONT
+
+# ── BACK BODY ─────────────────────────────────────────────────────
+# Slightly wider back panel: ~390mm wide, 640mm tall
+# grain vertical, 180° rotation allowed
+P,BACK-BODY,1,Cotton,0,0,0,0,90,1,Shirt back panel
+PL,0, 0,0, 390,0, 410,60, 390,640, 0,640, 0,0
+G,195,30, 195,610
+N,195,0, 270, 0, 8, 3
+T,160,320, 0, 12, BACK
+
+# ── SLEEVE ────────────────────────────────────────────────────────
+# Tapered sleeve: 300mm at cap, 220mm at cuff, 520mm long
+# grain horizontal (0°), 180° rotation, qty 2
+P,SLEEVE,2,Cotton,0,0,0,0,0,1,Shirt sleeve
+PL,0, 0,0, 300,0, 280,520, 20,520, 0,0
+G,20,260, 280,260
+N,150,0, 270, 0, 8, 3
+T,110,260, 0, 12, SLEEVE
+
+# ── COLLAR BAND ───────────────────────────────────────────────────
+# Narrow collar band: 420mm wide, 70mm tall
+# grain horizontal (0°), no rotation, qty 1
+P,COLLAR,1,Cotton,0,0,0,0,0,0,Collar band
+PL,0, 0,0, 420,0, 415,70, 5,70, 0,0
+G,10,35, 410,35
+T,175,35, 0, 12, COLLAR
+
+# ── CHEST POCKET ──────────────────────────────────────────────────
+# Small rectangular pocket: 130mm wide, 140mm tall
+# grain vertical, free rotation allowed, qty 2
+P,POCKET,2,Cotton,0,0,0,0,90,3,Chest pocket
+PL,0, 0,0, 130,0, 130,140, 0,140, 0,0
+G,65,10, 65,130
+
+EOF

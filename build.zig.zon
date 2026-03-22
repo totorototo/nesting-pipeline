@@ -33,8 +33,7 @@
     // internet connectivity.
     .dependencies = .{
         .astm_parser = .{
-            .url = "https://github.com/totorototo/astm-parser/archive/refs/heads/main.tar.gz",
-            .hash = "astm_parser-0.1.0-CPqxtQOpAADLIJ8nz4urMaFh_dpspY5A09F7NN-IUl47",
+            .path = "../parser",
         },
         .bin_packing_solver = .{
             .path = "../bin-packing-solver",

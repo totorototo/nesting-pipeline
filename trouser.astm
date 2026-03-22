@@ -1,0 +1,59 @@
+# ASTM D6673 — Trouser pattern, size EU 44 / UK 34
+# Units: mm  |  Front rise: 280  Inseam: 800  Outseam: 1060
+# Strip width: 1500mm
+H,ASTM-D6673,1.0,MM,Trouser EU44,2026-03-22,rubicon
+
+M,MARKER001,1500,6000,Denim,0,
+
+# ── FRONT PANEL ──────────────────────────────────────────────────
+# Per leg, qty=2. Grain vertical (90°). 180° rotation (mirror left/right).
+# Waist (top) → side seam → hem → inseam → crotch extension → back to waist.
+# Crotch extension dips into negative X — normalised by solver.
+P,FRONT-PANEL,2,Denim,0,0,0,0,90,1,Trouser front panel
+PL,0,0,0,220,0,245,560,250,1060,25,1060,10,800,0,270,-30,290,-35,320,0,0
+G,110,20,110,1040
+N,110,0,270,0,8,3
+N,0,270,0,0,8,3
+T,100,530,0,12,FRONT
+
+# ── BACK PANEL ───────────────────────────────────────────────────
+# Per leg, qty=2. Grain vertical. 180° rotation.
+# Wider waist, deeper crotch extension and seat curve than front.
+P,BACK-PANEL,2,Denim,0,0,0,0,90,1,Trouser back panel
+PL,0,0,0,265,0,285,560,280,1060,30,1060,10,800,-10,340,-55,370,-65,410,-15,430,0,0
+G,130,20,130,1040
+N,130,0,270,0,8,3
+T,120,530,0,12,BACK
+
+# ── WAISTBAND ────────────────────────────────────────────────────
+# Full waistband: 880mm long (waist circumference + overlap), 65mm wide.
+# Grain horizontal (0°). No rotation — fly button mark makes it asymmetric.
+P,WAISTBAND,1,Denim,0,0,0,0,0,0,Waistband
+PL,0,0,0,880,0,880,65,0,65,0,0
+G,10,32,870,32
+N,440,0,270,0,6,2
+T,420,32,0,12,WAISTBAND
+
+# ── FLY FACING ───────────────────────────────────────────────────
+# Curved fly shield, qty=1. Grain vertical. No rotation (asymmetric).
+P,FLY-FACING,1,Denim,0,0,0,0,90,0,Fly facing
+PL,0,0,0,80,0,85,140,75,280,0,280,0,0
+G,38,20,38,260
+T,20,130,0,10,FLY
+
+# ── FRONT POCKET BAG ─────────────────────────────────────────────
+# D-shaped pocket bag: 185mm wide, 240mm tall. qty=2.
+# Grain vertical. 180° rotation (left/right).
+P,FRONT-POCKET-BAG,2,Denim,0,0,0,0,90,1,Front pocket bag
+PL,0,0,0,185,0,200,120,180,240,0,240,0,0
+G,92,15,92,225
+
+# ── BACK WELT POCKET ─────────────────────────────────────────────
+# Rectangular welt pocket facing: 140mm wide, 30mm tall. qty=2.
+# Grain horizontal. Free rotation.
+P,BACK-WELT,2,Denim,0,0,0,0,0,3,Back welt pocket facing
+PL,0,0,0,140,0,140,30,0,30,0,0
+G,10,15,130,15
+T,45,15,0,10,WELT
+
+EOF

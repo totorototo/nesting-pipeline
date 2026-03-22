@@ -27,6 +27,7 @@ pub fn build(b: *std.Build) void {
             .optimize = optimize,
             .imports = &.{
                 .{ .name = "nesting_pipeline", .module = mod },
+                .{ .name = "bin_packing_solver", .module = solver_mod },
             },
         }),
     });
